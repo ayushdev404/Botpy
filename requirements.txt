@@ -1,0 +1,5 @@
+pyrogram==2.0.106
+python-dotenv==1.0.1
+pyaes==1.6.1
+pysocks==1.7.1
+EQUIRED_VARS = ["30769039", "069b69bf6d8e252cbe9ee62d8eb36b06", "8L320580740:AAF4zuIIi5Ke3s84IzecefjxM0n4EXegVw", "8315156605", "MouryanMovieBot"]
